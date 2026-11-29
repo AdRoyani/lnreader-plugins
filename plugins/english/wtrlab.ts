@@ -54,8 +54,8 @@ function resolveTokens(
 class WTRLAB implements Plugin.PluginBase {
   id = 'WTRLAB';
   name = 'WTR-LAB(ID)';
-  site = 'https://wtr-lab.com/id/';
-  version = '1.3.0';
+  site = 'https://wtr-lab.com/';
+  version = '1.3.1';
   icon = 'src/en/wtrlab/icon.png';
   sourceLang = 'id/';
   baggage = '';
@@ -418,7 +418,7 @@ class WTRLAB implements Plugin.PluginBase {
       return novels;
     } else {
       const finderPage = await this.fetchSite(
-        this.site + 'en/novel-finder',
+        this.site + 'id/novel-finder',
       ).then(res => res.text());
       const finderCheerio = parseHTML(finderPage);
       const nextData = finderCheerio('#__NEXT_DATA__').html();
@@ -427,7 +427,7 @@ class WTRLAB implements Plugin.PluginBase {
       }
       const buildId = JSON.parse(nextData).buildId;
 
-      link = `${this.site}_next/data/${buildId}/en/novel-finder.json?${params.toString()}`;
+      link = `${this.site}_next/data/${buildId}/id/novel-finder.json?${params.toString()}`;
 
       const response = await this.fetchSite(link);
       const json = await response.json();
@@ -776,7 +776,7 @@ class WTRLAB implements Plugin.PluginBase {
           'X-Goog-API-Key': 'AIzaSyATBXajvzQLTDHEQbcpq0Ihe0vWDHmO520',
         },
         'referrer': 'https://wtr-lab.com/',
-        'body': `[[${JSON.stringify(contained)},"zh-CN","en"],"te_lib"]`,
+        'body': `[[${JSON.stringify(contained)},"zh-CN","id"],"te_lib"]`,
         'method': 'POST',
       },
     );
