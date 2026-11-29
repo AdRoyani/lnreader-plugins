@@ -54,10 +54,10 @@ function resolveTokens(
 class WTRLAB implements Plugin.PluginBase {
   id = 'WTRLAB-ID';
   name = 'WTR-LAB(ID)';
-  site = 'https://wtr-lab.com/';
+  site = 'https://wtr-lab.com/id/';
   version = '1.3.0';
   icon = 'src/en/wtrlab/icon.png';
-  sourceLang = 'id';
+  sourceLang = 'id/';
   baggage = '';
   trace = '';
 
