@@ -29,6 +29,7 @@ function escapeHtml(str: string): string {
     .replace(/'/g, '&#39;');
 }
 
+
 function resolveTokens(
   str: string | undefined | null,
   escapeHtmlFlag = false,
