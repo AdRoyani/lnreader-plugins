@@ -57,7 +57,7 @@ class WTRLAB implements Plugin.PluginBase {
   site = 'https://wtr-lab.com/id/';
   version = '1.2.6';
   icon = 'src/en/wtrlab/icon.png';
-  sourceLang = 'en/';
+  sourceLang = 'id/';
   baggage = '';
   trace = '';
 
